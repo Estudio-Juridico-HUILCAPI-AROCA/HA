@@ -4,704 +4,561 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ESTUDIO JURÍDICO HUILCAPI & AROCA | Firma de Abogados</title>
-  <meta name="description" content="Estudio Jurídico Huilcapi & Aroca. Atención legal a nivel nacional en Ecuador. Teléfonos: 098 279 4792 - 099 464 3660.">
-
+  <meta name="description" content="Estudio Jurídico Huilcapi & Aroca. Asesoría legal a nivel nacional en Ecuador. Atención presencial y virtual. Teléfonos: 098 279 4792 - 099 464 3660.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:title" content="Estudio Jurídico Huilcapi & Aroca">
+  <meta property="og:description" content="Soluciones legales e integridad jurídica a nivel nacional. Consulta con nuestro asistente legal y contacta directamente a un abogado por WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23081d33'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='26' fill='%23c9a24b' text-anchor='middle'%3EH%26A%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
-
-  <style>
-    .whatsapp-btn {
-      background: #25D366;
-      color: #ffffff;
-      border: none;
-      border-radius: 50px;
-      padding: 14px 24px;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 0.3px;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      box-shadow: 0 5px 18px rgba(37, 211, 102, 0.35);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "name": "Estudio Jurídico Huilcapi & Aroca",
+      "description": "Firma de abogados con atención legal a nivel nacional en Ecuador, modalidad presencial y virtual.",
+      "telephone": ["+593982794792", "+593994643660"],
+      "areaServed": "Ecuador",
+      "address": { "@type": "PostalAddress", "addressCountry": "EC" },
+      "priceRange": "$$"
     }
-
-    .whatsapp-btn::before {
-      content: "☎";
-      font-size: 21px;
-    }
-
-    .whatsapp-btn:hover {
-      transform: translateY(-4px) scale(1.04);
-      box-shadow: 0 9px 25px rgba(37, 211, 102, 0.45);
-    }
-
-    .whatsapp-btn:active {
-      transform: scale(0.96);
-    }
-
-    .chat-messages .bot-msg {
-      white-space: pre-line;
-      line-height: 1.6;
-    }
-
-    .chat-messages {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .user-msg {
-      background: #dcf8c6;
-      padding: 10px 14px;
-      border-radius: 12px 12px 0 12px;
-      align-self: flex-end;
-      max-width: 85%;
-      margin: 6px 0;
-      font-size: 14px;
-      white-space: pre-line;
-    }
-
-    .chat-input-area {
-      display: flex;
-      gap: 8px;
-      padding: 10px;
-      border-top: 1px solid #e0e0e0;
-      background: #fff;
-    }
-
-    .chat-input-area input {
-      flex: 1;
-      padding: 10px 12px;
-      border: 1px solid #ccc;
-      border-radius: 20px;
-      font-size: 14px;
-      outline: none;
-    }
-
-    .chat-input-area input:focus {
-      border-color: #25D366;
-    }
-
-    .chat-input-area button {
-      background: #25D366;
-      color: #fff;
-      border: none;
-      border-radius: 20px;
-      padding: 10px 18px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .chat-input-area button:hover {
-      background: #1eb857;
-    }
-
-    .chat-options button,
-    #chatMessages > button {
-      cursor: pointer;
-    }
-  </style>
+  </script>
 </head>
 
 <body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
 
-  <nav class="navbar">
-    <div class="logo-container">
-      <img src="logo-empresa.jpeg" alt="Logo Estudio Jurídico Huilcapi & Aroca" class="logo-img">
-      <span class="logo-text">ESTUDIO JURÍDICO HUILCAPI & AROCA</span>
-    </div>
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a href="#inicio" class="brand">
+        <span class="brand-logo">
+          <img src="logo-empresa.jpeg" alt="Logo Estudio Jurídico Huilcapi & Aroca" onerror="this.remove()">
+          <span class="brand-monogram" aria-hidden="true">H&amp;A</span>
+        </span>
+        <span class="brand-text">
+          <strong>Huilcapi &amp; Aroca</strong>
+          <small>Estudio Jurídico</small>
+        </span>
+      </a>
 
-    <ul class="nav-links">
-      <li><a href="#inicio">Inicio</a></li>
-      <li><a href="#abogados">Abogados</a></li>
-      <li><a href="#areas">Áreas Legales</a></li>
-      <li><a href="#calculadoras">Calculadoras</a></li>
-      <li><a href="#consultas">Contacto</a></li>
-    </ul>
-  </nav>
-
-  <header id="inicio" class="hero">
-    <div class="hero-content">
-      <img src="logo-empresa.jpeg" alt="Logo Oficial" class="hero-logo">
-      <span class="hero-eyebrow">ESTUDIO JURÍDICO</span>
-      <h1>HUILCAPI & AROCA</h1>
-      <p class="subtitle">Soluciones Legales e Integridad Jurídica a Nivel Nacional</p>
-      <p class="hero-phones">
-        Teléfonos:
-        <a href="tel:0982794792">098 279 4792</a>
-        &nbsp;|&nbsp;
-        <a href="tel:0994643660">099 464 3660</a>
-      </p>
-      <a href="#consultas" class="btn-gold">Agendar Consulta</a>
-    </div>
-  </header>
-
-  <section id="abogados" class="section bg-translucent">
-    <h2>Nuestros Profesionales</h2>
-    <p class="section-desc">Patrocinio y asesoría jurídica a nivel nacional.</p>
-
-    <div class="socios-container">
-
-      <div class="socio-card">
-        <div class="marco-foto">
-          <img src="foto-luis.jpg" alt="Abogado Luis Huilcapi" class="socio-foto">
-        </div>
-        <div class="socio-info">
-          <span class="socio-titulo">Abogado</span>
-          <h3>Luis Huilcapi</h3>
-          <div class="linea-dorada"></div>
-        </div>
-      </div>
-
-      <div class="socio-card">
-        <div class="marco-foto">
-          <img src="Foto-dixi.jpg" alt="Abogada Dixy Aroca" class="socio-foto">
-        </div>
-        <div class="socio-info">
-          <span class="socio-titulo">Abogada</span>
-          <h3>Dixy Aroca</h3>
-          <div class="linea-dorada"></div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="areas" class="section">
-    <h2>Nuestras Áreas de Práctica</h2>
-
-    <div class="cards-grid">
-      <div class="card">
-        <h3>Derecho Corporativo</h3>
-        <p>Asesoría integral a empresas, contratos comerciales y gestión de riesgos.</p>
-      </div>
-
-      <div class="card">
-        <h3>Derecho Civil y Familia</h3>
-        <p>Gestión de herencias, divorcios, pensiones alimenticias, propiedades y contratos.</p>
-      </div>
-
-      <div class="card">
-        <h3>Derecho Penal</h3>
-        <p>Defensa especializada y representación en procesos judiciales complejos.</p>
-      </div>
-
-      <div class="card">
-        <h3>Derecho Laboral</h3>
-        <p>Resolución de conflictos laborales, liquidaciones, despidos y contratos.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="calculadoras" class="section bg-translucent">
-    <h2>Herramientas de Cálculo Legal (Ecuador 2026)</h2>
-    <p class="section-desc">Obtén una estimación referencial gratuita basada en la normativa vigente.</p>
-
-    <div class="calculadoras-grid">
-
-      <div class="calc-card">
-        <div class="calc-header">
-          <h3>1. Liquidación Laboral Real (SBU $482)</h3>
-          <span class="badge-ley">Código del Trabajo</span>
-        </div>
-
-        <div class="form-group">
-          <label for="sueldoLaboral">Último Sueldo Mensual ($):</label>
-          <input type="number" id="sueldoLaboral" value="482" min="1">
-        </div>
-
-        <div class="form-group">
-          <label for="aniosTrabajo">Años completos trabajados:</label>
-          <input type="number" id="aniosTrabajo" value="1" min="0" max="40">
-        </div>
-
-        <div class="form-group">
-          <label for="motivoSalida">Motivo de terminación:</label>
-          <select id="motivoSalida">
-            <option value="renuncia">Renuncia Voluntaria (Desahucio)</option>
-            <option value="despido">Despido Intempestivo</option>
-          </select>
-        </div>
-
-        <button type="button" class="btn-gold full-width" onclick="calcularLiquidacion()">
-          Calcular Liquidación
-        </button>
-
-        <div id="resLiquidacion" class="resultado-box hidden">
-          <p class="res-detalle" id="detalleLiquidacion"></p>
-          <p class="res-total">Estimado: <strong id="totalLiquidacion">$0.00</strong></p>
-        </div>
-      </div>
-
-      <div class="calc-card">
-        <div class="calc-header">
-          <h3>2. Pensión Alimenticia SUPA 2026</h3>
-          <span class="badge-ley">Tabla MIES / MDH</span>
-        </div>
-
-        <div class="form-group">
-          <label for="ingresosSupa">Ingresos Netos del Alimentante ($):</label>
-          <input type="number" id="ingresosSupa" value="482" min="482">
-        </div>
-
-        <div class="form-group">
-          <label for="numHijos">Número de Hijos:</label>
-          <select id="numHijos">
-            <option value="1">1 Hijo/a</option>
-            <option value="2">2 Hijos/as</option>
-            <option value="3">3 o más Hijos/as</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="edadHijos">Edad del hijo/a mayor:</label>
-          <select id="edadHijos">
-            <option value="menor">De 0 a 2 años, 11 meses</option>
-            <option value="mayor">De 3 años en adelante</option>
-          </select>
-        </div>
-
-        <button type="button" class="btn-gold full-width" onclick="calcularSupa()">
-          Calcular Pensión
-        </button>
-
-        <div id="resSupa" class="resultado-box hidden">
-          <p class="res-detalle" id="detalleSupa"></p>
-          <p class="res-total">Pensión Mensual: <strong id="totalSupa">$0.00</strong></p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="consultas" class="section">
-    <h2>Agendar Asesoría Legal</h2>
-    <p class="section-desc">Selecciona el área de tu caso y coordina una atención personalizada a nivel nacional.</p>
-
-    <div class="consulta-box">
-
-      <div class="form-group">
-        <label for="nombreCliente">Tu Nombre Completo:</label>
-        <input type="text" id="nombreCliente" placeholder="Ej. Juan Pérez">
-      </div>
-
-      <div class="form-group">
-        <label for="tipoConsulta">Especialidad Requerida:</label>
-        <select id="tipoConsulta">
-          <option value="Derecho Civil y Familia">Derecho Civil y Familia</option>
-          <option value="Derecho Laboral">Derecho Laboral</option>
-          <option value="Derecho Penal">Derecho Penal</option>
-          <option value="Derecho Corporativo">Derecho Corporativo</option>
-          <option value="Otro trámite legal">Otro trámite legal</option>
-        </select>
-      </div>
-
-      <div class="form-group">
-        <label for="modalidad">Modalidad de Atención:</label>
-        <select id="modalidad">
-          <option value="Virtual (Videollamada / Teléfono)">Virtual (Videollamada / Teléfono)</option>
-          <option value="Presencial">Presencial</option>
-        </select>
-      </div>
-
-      <button type="button" class="btn-confirmar" onclick="confirmarCita()">
-        Solicitar Cita por WhatsApp
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
       </button>
 
-    </div>
-  </section>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#abogados">Abogados</a></li>
+        <li><a href="#areas">Áreas legales</a></li>
+        <li><a href="#calculadoras">Calculadoras</a></li>
+        <li><a href="#consultas">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <footer>
-    <p class="footer-brand"><strong>ESTUDIO JURÍDICO HUILCAPI & AROCA</strong></p>
-    <p>Atención Jurídica a Nivel Nacional | Modalidad Presencial y Virtual</p>
-    <p class="footer-phones">
-      Teléfonos de Contacto:
-      <strong>098 279 4792</strong>
-      &nbsp;|&nbsp;
-      <strong>099 464 3660</strong>
-    </p>
-    <p class="copy">&copy; 2026 ESTUDIO JURÍDICO HUILCAPI & AROCA. Todos los derechos reservados.</p>
-  </footer>
+  <main>
+    <!-- ================= HERO ================= -->
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <div class="hero-logo">
+          <img src="logo-empresa.jpeg" alt="Logo oficial" onerror="this.remove()">
+          <span aria-hidden="true">H&amp;A</span>
+        </div>
 
-  <!-- ASISTENTE VIRTUAL LEGAL -->
-  <div class="chatbot-container">
+        <span class="eyebrow">Estudio jurídico · Ecuador</span>
+        <h1>Huilcapi <span>&amp;</span> Aroca</h1>
+        <p class="hero-sub">Soluciones legales e integridad jurídica a nivel nacional</p>
 
-    <div id="chatWindow" class="chat-window hidden">
+        <p class="hero-phones">
+          <span>Teléfonos:</span>
+          <a href="tel:+593982794792">098 279 4792</a>
+          <span class="phone-sep">|</span>
+          <a href="tel:+593994643660">099 464 3660</a>
+        </p>
 
-      <div class="chat-header">
-        <span>Asistente Virtual Legal</span>
-        <button type="button" onclick="toggleChat()" class="close-chat">&times;</button>
+        <div class="hero-actions">
+          <a href="#consultas" class="btn btn-gold">Agendar consulta</a>
+          <button type="button" class="btn btn-ghost" onclick="abrirChat()">
+            Consultar al asistente
+          </button>
+        </div>
+
+        <ul class="hero-badges">
+          <li><span class="badge-dot"></span> Atención nacional</li>
+          <li><span class="badge-dot"></span> Presencial y virtual</li>
+          <li><span class="badge-dot"></span> Confidencialidad</li>
+        </ul>
       </div>
 
-      <div id="chatMessages" class="chat-messages">
-        <div class="bot-msg">
-          ¡Hola! Bienvenido al <strong>Estudio Jurídico HUILCAPI & AROCA</strong>.
-          Soy tu asistente virtual. Escribe tu consulta o elige una opción.
+      <a href="#abogados" class="hero-scroll" aria-label="Bajar a la siguiente sección">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ================= ABOGADOS ================= -->
+    <section id="abogados" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Nuestro equipo</span>
+          <h2>Nuestros Profesionales</h2>
+          <p>Patrocinio y asesoría jurídica a nivel nacional, con atención cercana y confidencial.</p>
+        </div>
+
+        <div class="lawyers">
+          <article class="lawyer-card">
+            <div class="photo-frame" data-initials="LH">
+              <img src="foto-luis.jpg" alt="Abogado Luis Huilcapi" onerror="this.remove()">
+            </div>
+            <div class="lawyer-info">
+              <span class="lawyer-role">Abogado</span>
+              <h3>Luis Huilcapi</h3>
+              <div class="gold-line"></div>
+              <p>Patrocinio y asesoría legal con atención directa a nivel nacional.</p>
+              <div class="lawyer-actions">
+                <a class="mini-link" href="https://wa.me/593982794792?text=Hola%20Abg.%20Luis%20Huilcapi%2C%20necesito%20una%20asesor%C3%ADa%20legal." target="_blank" rel="noopener">
+                  WhatsApp
+                </a>
+                <a class="mini-link muted" href="tel:+593982794792">Llamar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="lawyer-card">
+            <div class="photo-frame" data-initials="DA">
+              <img src="Foto-dixi.jpg" alt="Abogada Dixy Aroca" onerror="this.remove()">
+            </div>
+            <div class="lawyer-info">
+              <span class="lawyer-role">Abogada</span>
+              <h3>Dixy Aroca</h3>
+              <div class="gold-line"></div>
+              <p>Acompañamiento jurídico con enfoque en derechos y solución de conflictos.</p>
+              <div class="lawyer-actions">
+                <a class="mini-link" href="https://wa.me/593994643660?text=Hola%20Abg.%20Dixy%20Aroca%2C%20necesito%20una%20asesor%C3%ADa%20legal." target="_blank" rel="noopener">
+                  WhatsApp
+                </a>
+                <a class="mini-link muted" href="tel:+593994643660">Llamar</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ÁREAS ================= -->
+    <section id="areas" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Qué hacemos</span>
+          <h2>Nuestras Áreas de Práctica</h2>
+          <p>Orientación y patrocinio en las ramas del Derecho que más afectan tu vida y tu patrimonio.</p>
+        </div>
+
+        <div class="areas-grid">
+          <article class="area-card">
+            <span class="area-num">01</span>
+            <div class="area-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16"/><path d="M15 9h3a2 2 0 0 1 2 2v10"/><path d="M2 21h20"/><path d="M8 7h3M8 11h3M8 15h3"/></svg>
+            </div>
+            <h3>Derecho Corporativo</h3>
+            <p>Asesoría integral a empresas, contratos comerciales y gestión de riesgos.</p>
+          </article>
+
+          <article class="area-card">
+            <span class="area-num">02</span>
+            <div class="area-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10Z"/><path d="M9 11h6M12 8v6"/></svg>
+            </div>
+            <h3>Derecho Civil y Familia</h3>
+            <p>Herencia, divorcios, alimentos, tenencia, propiedades y contratos.</p>
+          </article>
+
+          <article class="area-card">
+            <span class="area-num">03</span>
+            <div class="area-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v5c0 4.5 3.4 7.9 8 9 4.6-1.1 8-4.5 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Derecho Penal</h3>
+            <p>Defensa especializada y representación en procesos judiciales complejos.</p>
+          </article>
+
+          <article class="area-card">
+            <span class="area-num">04</span>
+            <div class="area-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 12h18M10 12v2h4v-2"/></svg>
+            </div>
+            <h3>Derecho Laboral</h3>
+            <p>Despidos, liquidaciones, acoso laboral, contratos y conflictos de trabajo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CALCULADORAS ================= -->
+    <section id="calculadoras" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Herramientas gratuitas</span>
+          <h2>Calculadoras Legales 2026</h2>
+          <p>Estimaciones referenciales basadas en el SBU de $482 y en la normativa ecuatoriana vigente.</p>
+        </div>
+
+        <div class="calc-grid">
+          <!-- LIQUIDACIÓN -->
+          <article class="calc-card">
+            <div class="calc-head">
+              <h3>Liquidación laboral</h3>
+              <span class="badge-ley">Código del Trabajo</span>
+            </div>
+
+            <div class="field">
+              <label for="sueldoLaboral">Último sueldo mensual ($)</label>
+              <input type="number" id="sueldoLaboral" value="482" min="1" step="0.01" inputmode="decimal">
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="aniosTrabajo">Años completos</label>
+                <input type="number" id="aniosTrabajo" value="1" min="0" max="40" step="1">
+              </div>
+              <div class="field">
+                <label for="mesesAdicionales">Meses adicionales</label>
+                <input type="number" id="mesesAdicionales" value="0" min="0" max="11" step="1">
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="mesesAnio">Meses del año en curso</label>
+                <input type="number" id="mesesAnio" value="12" min="0" max="12" step="1">
+              </div>
+              <div class="field">
+                <label for="motivoSalida">Motivo de salida</label>
+                <select id="motivoSalida">
+                  <option value="renuncia">Renuncia simple (sin preaviso)</option>
+                  <option value="desahucio">Desahucio (preaviso de 15 días)</option>
+                  <option value="despido">Despido intempestivo</option>
+                  <option value="mutuo">Mutuo acuerdo</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-gold full-width" onclick="calcularLiquidacion()">
+              Calcular liquidación
+            </button>
+
+            <div id="resLiquidacion" class="result" aria-live="polite">
+              <p class="result-detail" id="detalleLiquidacion"></p>
+              <p class="result-total"><span>Total estimado</span> <strong id="totalLiquidacion">$0.00</strong></p>
+            </div>
+
+            <p class="hint">No incluye salarios pendientes, horas extra, comisiones, utilidades ni fondos de reserva acumulados de años anteriores (verifícalos en el IESS). Es un valor referencial.</p>
+          </article>
+
+          <!-- SUPA -->
+          <article class="calc-card">
+            <div class="calc-head">
+              <h3>Pensión alimenticia</h3>
+              <span class="badge-ley">Tabla 2026</span>
+            </div>
+
+            <div class="field">
+              <label for="ingresosSupa">Ingreso mensual del alimentante ($)</label>
+              <input type="number" id="ingresosSupa" value="482" min="1" step="0.01" inputmode="decimal">
+            </div>
+
+            <div class="field">
+              <label for="tipoIngreso">¿Ese valor ya descuenta el IESS?</label>
+              <select id="tipoIngreso">
+                <option value="bruto">No, es un valor bruto (descontar 9,45 %)</option>
+                <option value="neto">Sí, ya está neto</option>
+              </select>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="numHijos">Número de hijos</label>
+                <select id="numHijos">
+                  <option value="1">1 hijo/a</option>
+                  <option value="2">2 hijos/as</option>
+                  <option value="3">3 o más hijos/as</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="edadHijos">Edad del hijo/a mayor</label>
+                <select id="edadHijos">
+                  <option value="menor">0 a 2 años, 11 meses</option>
+                  <option value="mayor">3 años en adelante</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-gold full-width" onclick="calcularSupa()">
+              Calcular pensión
+            </button>
+
+            <div id="resSupa" class="result" aria-live="polite">
+              <p class="result-detail" id="detalleSupa"></p>
+              <p class="result-total"><span>Pensión mensual total</span> <strong id="totalSupa">$0.00</strong></p>
+              <p class="result-extra" id="porHijoSupa"></p>
+            </div>
+
+            <p class="hint">La tabla fija mínimos obligatorios; el juez puede fijar un monto mayor según las necesidades del niño/a.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section id="consultas" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Hablemos</span>
+          <h2>Agendar Asesoría Legal</h2>
+          <p>Selecciona el área de tu caso y coordina una atención personalizada a nivel nacional.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info">
+            <span class="kicker kicker-light">Contacto directo</span>
+            <h3>Estamos para escucharte</h3>
+            <p>Cuéntanos brevemente tu caso. Coordinamos atención virtual o presencial previa cita.</p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Abg. Luis Huilcapi</span>
+                  <a href="tel:+593982794792">098 279 4792</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Abg. Dixy Aroca</span>
+                  <a href="tel:+593994643660">099 464 3660</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20"/></svg>
+                </span>
+                <div>
+                  <span class="contact-label">Cobertura</span>
+                  <span>Atención a nivel nacional, virtual y presencial.</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-note">
+              <strong>Confidencialidad:</strong> tu información se usa únicamente para orientar tu consulta y coordinar la cita.
+            </div>
+          </aside>
+
+          <form class="contact-form" onsubmit="event.preventDefault(); confirmarCita();">
+            <div class="field">
+              <label for="nombreCliente">Nombre completo</label>
+              <input type="text" id="nombreCliente" placeholder="Ej. Juan Pérez" autocomplete="name">
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="tipoConsulta">Especialidad requerida</label>
+                <select id="tipoConsulta">
+                  <option value="Derecho Civil y Familia">Derecho Civil y Familia</option>
+                  <option value="Derecho Laboral">Derecho Laboral</option>
+                  <option value="Derecho Penal">Derecho Penal</option>
+                  <option value="Derecho Corporativo">Derecho Corporativo</option>
+                  <option value="Otro trámite legal">Otro trámite legal</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="modalidad">Modalidad de atención</label>
+                <select id="modalidad">
+                  <option value="Virtual (videollamada / teléfono)">Virtual (videollamada / teléfono)</option>
+                  <option value="Presencial">Presencial</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="detalleCaso">Cuéntanos brevemente tu caso <span class="optional">(opcional)</span></label>
+              <textarea id="detalleCaso" rows="3" placeholder="Ej. Necesito revisar mi liquidación por despido."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="lineaContacto">Línea de atención</label>
+              <select id="lineaContacto">
+                <option value="luis">Abg. Luis Huilcapi · 098 279 4792</option>
+                <option value="dixy">Abg. Dixy Aroca · 099 464 3660</option>
+                <option value="ambos">Enviar a ambos abogados</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-navy full-width">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+              Solicitar cita por WhatsApp
+            </button>
+
+            <p class="hint center">Al pulsar el botón se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-logo small">
+              <img src="logo-empresa.jpeg" alt="" onerror="this.remove()">
+              <span class="brand-monogram" aria-hidden="true">H&amp;A</span>
+            </span>
+            <div>
+              <strong>Huilcapi &amp; Aroca</strong>
+              <small>Estudio Jurídico</small>
+            </div>
+          </div>
+          <p class="footer-copy">Soluciones legales e integridad jurídica a nivel nacional. Atención presencial y virtual en Ecuador.</p>
+        </div>
+
+        <div>
+          <h4>Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#abogados">Abogados</a></li>
+            <li><a href="#areas">Áreas legales</a></li>
+            <li><a href="#calculadoras">Calculadoras</a></li>
+            <li><a href="#consultas">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contacto</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+593982794792">098 279 4792 · Abg. Luis Huilcapi</a></li>
+            <li><a href="tel:+593994643660">099 464 3660 · Abg. Dixy Aroca</a></li>
+            <li><a href="https://wa.me/593982794792" target="_blank" rel="noopener">WhatsApp Luis</a></li>
+            <li><a href="https://wa.me/593994643660" target="_blank" rel="noopener">WhatsApp Dixy</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="chat-input-area">
-        <input
-          type="text"
-          id="chatInput"
-          placeholder="Escribe tu consulta aquí..."
-          onkeydown="if(event.key==='Enter') enviarMensajeLibre()"
-        >
-        <button type="button" onclick="enviarMensajeLibre()">Enviar</button>
+      <div class="footer-bottom">
+        <span>&copy; <span id="anioActual">2026</span> Estudio Jurídico Huilcapi &amp; Aroca. Todos los derechos reservados.</span>
+        <span>La información de esta web es referencial y no sustituye una consulta legal personalizada.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= ASISTENTE VIRTUAL ================= -->
+  <div class="chatbot-container">
+    <div id="chatWindow" class="chat-window hidden" role="dialog" aria-modal="false" aria-labelledby="chatTitle">
+      <header class="chat-header">
+        <div class="chat-avatar">
+          <img src="logo-empresa.jpeg" alt="" onerror="this.remove()">
+          <span aria-hidden="true">H&amp;A</span>
+        </div>
+        <div class="chat-head-info">
+          <strong id="chatTitle">Asistente Legal</strong>
+          <span class="chat-status"><i></i> En línea · Normativa ecuatoriana</span>
+        </div>
+        <div class="chat-head-actions">
+          <button type="button" class="chat-head-wa" onclick="contactarAbogado('ambos')" aria-label="Enviar esta consulta a ambos abogados por WhatsApp" title="Enviar a ambos por WhatsApp">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+          </button>
+          <button type="button" onclick="toggleChat(false)" aria-label="Cerrar asistente">&times;</button>
+        </div>
+      </header>
+
+      <div id="chatMessages" class="chat-messages" role="log" aria-live="polite" aria-label="Conversación con el asistente legal">
+        <div class="msg bot">
+          <div class="msg-avatar" aria-hidden="true">⚖️</div>
+          <div class="msg-bubble">
+            ¡Hola! Soy el asistente virtual del <strong>Estudio Jurídico Huilcapi &amp; Aroca</strong>.
+            Puedo orientarte con base en la Constitución y la normativa ecuatoriana sobre alimentos, despido, divorcio, tenencia, arriendos, herencias, violencia y más.
+            <br><br>Cuéntame tu caso o elige una opción. 🔒 Tu consulta es confidencial.
+            <div class="msg-actions">
+              <button type="button" onclick="responderTema('cita')">Agendar cita</button>
+              <button type="button" onclick="responderTema('contacto')">Hablar con un abogado</button>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <div class="chat-options">
-        <button type="button" onclick="responderBot('alimentos')">¿Cómo iniciar juicio de alimentos?</button>
-        <button type="button" onclick="responderBot('despido')">¿Qué hacer ante un despido?</button>
-        <button type="button" onclick="responderBot('divorcio')">Requisitos para divorcio</button>
-        <button type="button" onclick="responderBot('cobertura')">¿Atienden en todo el país?</button>
-        <button type="button" onclick="contactarDesdeChat()">Contactar con un abogado</button>
+      <div class="chat-quick" id="chatQuick" aria-label="Consultas frecuentes">
+        <button type="button" data-topic="alimentos">Alimentos</button>
+        <button type="button" data-topic="despido">Despido</button>
+        <button type="button" data-topic="divorcio">Divorcio</button>
+        <button type="button" data-topic="tenencia">Tenencia</button>
+        <button type="button" data-topic="violencia">Violencia</button>
+        <button type="button" data-topic="arriendo">Arriendo</button>
+        <button type="button" data-topic="herencia">Herencia</button>
+        <button type="button" data-topic="cobertura">Cobertura</button>
+        <button type="button" data-topic="contacto">Contacto</button>
       </div>
 
+      <form id="chatForm" class="chat-inputbar" autocomplete="off">
+        <input type="text" id="chatInput" placeholder="Escribe tu consulta legal..." aria-label="Escribe tu consulta legal" enterkeyhint="send" maxlength="500">
+        <button type="submit" aria-label="Enviar consulta">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        </button>
+      </form>
+
+      <p class="chat-foot">Orientación referencial. No sustituye la asesoría de un abogado.</p>
     </div>
 
-    <button type="button" class="chatbot-btn" onclick="toggleChat()">
-      Asistente Legal
-    </button>
+    <div class="chat-fab">
+      <button type="button" class="chat-launcher" id="chatLauncher" onclick="toggleChat()" aria-expanded="false" aria-controls="chatWindow">
+        <span class="launcher-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z"/><path d="M8 9h8M8 13h5"/></svg>
+        </span>
+        <span class="launcher-text">Asistente Legal</span>
+        <span class="launcher-dot" id="chatUnread" aria-label="Mensajes nuevos">1</span>
+      </button>
 
+      <button type="button" class="wa-launcher" onclick="toggleWa()" aria-label="Contactar por WhatsApp" aria-expanded="false" aria-controls="waMenu">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+      </button>
+    </div>
+
+    <div id="waMenu" class="wa-menu hidden" role="dialog" aria-label="Contactar por WhatsApp">
+      <div class="wa-header">
+        <div>
+          <strong>Contactar por WhatsApp</strong>
+          <span>Elige un abogado o envía a ambos</span>
+        </div>
+        <button type="button" onclick="toggleWa(false)" class="close-wa" aria-label="Cerrar menú">&times;</button>
+      </div>
+
+      <div class="wa-options">
+        <button type="button" onclick="contactarAbogado('luis')">
+          <span class="wa-dot"></span>
+          <span><strong>Abg. Luis Huilcapi</strong><small>098 279 4792</small></span>
+        </button>
+
+        <button type="button" onclick="contactarAbogado('dixy')">
+          <span class="wa-dot"></span>
+          <span><strong>Abg. Dixy Aroca</strong><small>099 464 3660</small></span>
+        </button>
+
+        <button type="button" class="wa-both" onclick="contactarAbogado('ambos')">
+          <span class="wa-both-icon">⇄</span>
+          <span><strong>Enviar a ambos abogados</strong><small>Mismo mensaje a las dos líneas</small></span>
+        </button>
+      </div>
+
+      <p class="wa-note">WhatsApp no permite enviar a dos números en un solo enlace: abriremos el primero y te daremos el acceso al segundo con el mismo mensaje listo.</p>
+    </div>
   </div>
 
-  <!-- BOTÓN WHATSAPP MODERNO -->
-  <div class="whatsapp-container">
+  <!-- Aviso flotante -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-    <button type="button" class="whatsapp-btn" onclick="contactarAbogadoAleatorio()" aria-label="Abrir WhatsApp">
-      WhatsApp
-    </button>
-
-  </div>
-
-  <!-- FUNCIONES JAVASCRIPT -->
-  <script>
-
-    /* =========================================================
-       CONFIGURACIÓN
-       ========================================================= */
-    const telefonos = {
-      luis: "593982794792",
-      dixy: "593994643660"
-    };
-
-    const ABOGADOS = [
-      { nombre: "Abg. Luis Huilcapi", numero: telefonos.luis },
-      { nombre: "Abg. Dixy Aroca",    numero: telefonos.dixy }
-    ];
-
-    /* =========================================================
-       BASE DE CONOCIMIENTO INTERNO DEL ASISTENTE
-       ========================================================= */
-    const CONOCIMIENTO = {
-      alimentos: {
-        pregunta: "¿Cómo iniciar juicio de alimentos?",
-        palabrasClave: ["alimento", "pensión", "pension", "manutención", "manutencion", "hijo", "hija", "menor"],
-        respuesta: `⚖️ PENSIÓN ALIMENTICIA
-
-Para solicitar una pensión alimenticia en Ecuador, generalmente se necesita:
-
-1. Documento de identidad del representante y del menor.
-2. Partida de nacimiento del niño o adolescente.
-3. Información disponible sobre el padre o la madre obligado al pago.
-
-El monto depende de la tabla de pensiones alimenticias vigente y de las circunstancias del caso.`
-      },
-
-      despido: {
-        pregunta: "¿Qué hacer ante un despido?",
-        palabrasClave: ["despido", "despedido", "laboral", "trabajo", "trabajador", "liquidación", "liquidacion", "renuncia"],
-        respuesta: `⚖️ DESPIDO LABORAL
-
-Si has sido despedido de tu trabajo, te recomendamos:
-
-1. Conservar tu contrato de trabajo.
-2. Guardar roles de pago y comprobantes.
-3. Registrar tu fecha de ingreso y salida.
-4. Solicitar los documentos de terminación laboral.
-
-Dependiendo de las circunstancias, podrías tener derecho a indemnizaciones.`
-      },
-
-      divorcio: {
-        pregunta: "Requisitos para divorcio",
-        palabrasClave: ["divorcio", "divorciar", "separación", "separacion", "matrimonio", "cónyuge", "conyuge"],
-        respuesta: `⚖️ DIVORCIO EN ECUADOR
-
-Los requisitos dependen de cada situación:
-
-1. Si existe acuerdo entre los cónyuges.
-2. Si existen hijos menores de edad.
-3. Si hay bienes que deban liquidarse.
-4. Documentación del matrimonio y de las partes.
-
-Nuestro equipo puede ayudarte a identificar el procedimiento adecuado.`
-      },
-
-      cobertura: {
-        pregunta: "¿Atienden en todo el país?",
-        palabrasClave: ["país", "pais", "nacional", "cobertura", "atención", "atencion", "virtual", "presencial", "donde", "dónde"],
-        respuesta: `🌎 ATENCIÓN A NIVEL NACIONAL
-
-¡Sí! Ofrecemos atención jurídica a nivel nacional en Ecuador.
-
-✓ Atención virtual.
-✓ Atención presencial previa coordinación.
-✓ Orientación en varias áreas del Derecho.
-✓ Comunicación directa con nuestros profesionales.`
-      },
-
-      penal: {
-        pregunta: "Consulta penal",
-        palabrasClave: ["penal", "denuncia", "fiscalía", "fiscalia", "delito", "robo", "estafa"],
-        respuesta: `⚖️ MATERIA PENAL
-
-Podemos acompañarte en la denuncia y durante el proceso penal.
-
-Para orientarte necesitamos conocer brevemente:
-1. Qué ocurrió.
-2. Cuándo y dónde ocurrió.
-3. Si existe denuncia previa.
-
-Un abogado revisará tu caso y te contactará.`
-      },
-
-      corporativo: {
-        pregunta: "Consulta corporativa",
-        palabrasClave: ["empresa", "corporativo", "contrato", "comercial", "sociedad", "negocio"],
-        respuesta: `💼 DERECHO CORPORATIVO
-
-Asesoramos a empresas en:
-
-✓ Constitución de sociedades.
-✓ Contratos comerciales.
-✓ Gestión de riesgos.
-✓ Cumplimiento normativo.
-
-Cuéntanos brevemente tu necesidad para orientarte.`
-      }
-    };
-
-    /* =========================================================
-       ESTADO DEL CHAT
-       ========================================================= */
-    let historialChat = [];
-    let consultaPrincipal = "";
-    let preguntasSinMatch = 0;
-
-    /* =========================================================
-       ABRIR / CERRAR
-       ========================================================= */
-    function toggleChat() {
-      document.getElementById("chatWindow").classList.toggle("hidden");
-    }
-
-    /* =========================================================
-       AGREGAR MENSAJE AL CHAT
-       ========================================================= */
-    function agregarMensaje(texto, tipo = "bot") {
-      const chatMessages = document.getElementById("chatMessages");
-      const div = document.createElement("div");
-      div.className = tipo === "user" ? "user-msg" : "bot-msg";
-      div.textContent = texto;
-      chatMessages.appendChild(div);
-      chatMessages.scrollTop = chatMessages.scrollHeight;
-      historialChat.push(`${tipo === "user" ? "Cliente" : "Asistente"}: ${texto}`);
-    }
-
-    /* =========================================================
-       BUSCADOR DE RESPUESTAS
-       ========================================================= */
-    function buscarRespuesta(texto) {
-      const t = texto.toLowerCase();
-      for (const clave in CONOCIMIENTO) {
-        const item = CONOCIMIENTO[clave];
-        if (item.palabrasClave.some(p => t.includes(p))) {
-          return item.respuesta;
-        }
-      }
-      return null;
-    }
-
-    /* =========================================================
-       MENSAJE LIBRE DEL CLIENTE
-       ========================================================= */
-    function enviarMensajeLibre() {
-      const input = document.getElementById("chatInput");
-      const texto = input.value.trim();
-      if (!texto) return;
-
-      input.value = "";
-      agregarMensaje(texto, "user");
-
-      if (!consultaPrincipal) consultaPrincipal = texto;
-
-      const respuesta = buscarRespuesta(texto);
-
-      if (respuesta) {
-        setTimeout(() => agregarMensaje(respuesta, "bot"), 400);
-      } else {
-        preguntasSinMatch++;
-        setTimeout(() => {
-          agregarMensaje(
-            "Gracias por tu consulta. Un abogado revisará tu caso y te responderá a la brevedad.\n\nPuedes continuar por WhatsApp para una atención más rápida.",
-            "bot"
-          );
-          ofrecerWhatsApp();
-        }, 400);
-      }
-    }
-
-    /* =========================================================
-       BOTONES RÁPIDOS
-       ========================================================= */
-    function responderBot(tipo) {
-      const info = CONOCIMIENTO[tipo];
-      if (!info) return;
-
-      agregarMensaje(info.pregunta, "user");
-      if (!consultaPrincipal) consultaPrincipal = info.pregunta;
-
-      setTimeout(() => agregarMensaje(info.respuesta, "bot"), 300);
-    }
-
-    /* =========================================================
-       OFRECER WHATSAPP
-       ========================================================= */
-    function ofrecerWhatsApp() {
-      const chatMessages = document.getElementById("chatMessages");
-      if (document.getElementById("btnOfrecerWa")) return;
-
-      const aviso = document.createElement("div");
-      aviso.className = "bot-msg";
-      aviso.textContent = "¿Deseas continuar por WhatsApp con un abogado?";
-
-      const btn = document.createElement("button");
-      btn.id = "btnOfrecerWa";
-      btn.type = "button";
-      btn.textContent = "💬 Continuar por WhatsApp";
-      btn.onclick = contactarDesdeChat;
-
-      chatMessages.appendChild(aviso);
-      chatMessages.appendChild(btn);
-      chatMessages.scrollTop = chatMessages.scrollHeight;
-    }
-
-    /* =========================================================
-       MENSAJE COMPLETO PARA WHATSAPP
-       ========================================================= */
-    function crearMensajeWhatsApp(datos, abogadoAsignado) {
-      const nombresAbogados = ABOGADOS.map(a => a.nombre).join(" y ");
-
-      return `🔔 NUEVA CONSULTA – ASISTENTE VIRTUAL
-
-⚖️ ESTUDIO JURÍDICO HUILCAPI & AROCA
-
-👨‍⚖️ Abogados del estudio:
-${ABOGADOS.map(a => "• " + a.nombre).join("\n")}
-
-🎯 Abogado asignado automáticamente:
-• ${abogadoAsignado.nombre}
-
-👤 Cliente: ${datos.nombre || "(no indicó nombre)"}
-📋 Especialidad: ${datos.especialidad || "(no indicada)"}
-📍 Modalidad: ${datos.modalidad || "(no indicada)"}
-
-💬 Consulta del cliente:
-${consultaPrincipal || "(sin consulta registrada)"}
-
-📝 Historial de la conversación:
-${historialChat.length ? historialChat.join("\n") : "(sin historial)"}
-
-────────────────────────
-✅ EN UN MOMENTO SE CONTACTARA CON USTED:
-
-"Gracias por contactar al Estudio Jurídico Huilcapi & Aroca. Su consulta fue recibida y será atendida por ${nombresAbogados}. Le responderemos a la brevedad. ⚖️"
-
-────────────────────────
-📲 Este mensaje llegó a: ${abogadoAsignado.nombre}`;
-    }
-
-    /* =========================================================
-       ENVIAR A WHATSAPP
-       ========================================================= */
-    function enviarWhatsApp(numero, mensaje) {
-      const url = "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensaje);
-      window.open(url, "_blank", "noopener,noreferrer");
-    }
-
-    /* =========================================================
-       ELEGIR ABOGADO AL AZAR
-       ========================================================= */
-    function elegirAbogadoAleatorio() {
-      const index = Math.floor(Math.random() * ABOGADOS.length);
-      return ABOGADOS[index];
-    }
-
-    /* =========================================================
-       DATOS DEL FORMULARIO
-       ========================================================= */
-    function obtenerDatosCliente() {
-      return {
-        nombre: document.getElementById("nombreCliente").value.trim(),
-        especialidad: document.getElementById("tipoConsulta").value,
-        modalidad: document.getElementById("modalidad").value
-      };
-    }
-
-    /* =========================================================
-       FORMULARIO
-       ========================================================= */
-    function confirmarCita() {
-      const datos = obtenerDatosCliente();
-
-      if (!datos.nombre) {
-        alert("Por favor, escribe tu nombre completo antes de continuar.");
-        document.getElementById("nombreCliente").focus();
-        return;
-      }
-
-      const abogado = elegirAbogadoAleatorio();
-      enviarWhatsApp(abogado.numero, crearMensajeWhatsApp(datos, abogado));
-    }
-
-    /* =========================================================
-       BOTÓN FLOTANTE WHATSAPP (AL AZAR)
-       ========================================================= */
-    function contactarAbogadoAleatorio() {
-      const datos = obtenerDatosCliente();
-      const abogado = elegirAbogadoAleatorio();
-      enviarWhatsApp(abogado.numero, crearMensajeWhatsApp(datos, abogado));
-    }
-
-    /* =========================================================
-       CONTACTAR DESDE EL ASISTENTE (AL AZAR)
-       ========================================================= */
-    function contactarDesdeChat() {
-      if (!consultaPrincipal && historialChat.length === 0) {
-        agregarMensaje(
-          "Antes de contactar a un abogado, escríbeme brevemente tu consulta o elige una de las opciones.",
-          "bot"
-        );
-        return;
-      }
-
-      const datos = obtenerDatosCliente();
-      const abogado = elegirAbogadoAleatorio();
-
-      agregarMensaje(
-        `Perfecto. Tu consulta será enviada automáticamente a un abogado del estudio.\n\nAl abrir WhatsApp, toda la información llegará al abogado asignado.`,
-        "bot"
-      );
-
-      setTimeout(() => {
-        enviarWhatsApp(abogado.numero, crearMensajeWhatsApp(datos, abogado));
-      }, 600);
-    }
-
-  </script>
-
+  <script src="app.js" defer></script>
 </body>
 </html>
