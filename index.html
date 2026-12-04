@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ESTUDIO JURÍDICO HUILCAPI & AROCA | Firma de Abogados</title>
-  <meta name="description" content="Estudio Jurídico Huilcapi & Aroca. Atención legal a nivel nacional en Ecuador. Teléfonos: 099 464 3660 - 098 279 4792.">
+  <meta name="description" content="Estudio Jurídico Huilcapi & Aroca. Atención legal a nivel nacional en Ecuador. Teléfonos: 098 279 4792 - 099 464 3660.">
   <link rel="stylesheet" href="styles.css">
   <link href="https://googleapis.com" rel="stylesheet">
 </head>
@@ -30,7 +30,7 @@
       <span class="hero-eyebrow">ESTUDIO JURÍDICO</span>
       <h1>HUILCAPI & AROCA</h1>
       <p class="subtitle">Soluciones Legales e Integridad Jurídica a Nivel Nacional</p>
-      <p class="hero-phones">Teléfonos: <a href="tel:0994643660">099 464 3660</a> &nbsp;|&nbsp; <a href="tel:0982794792">098 279 4792</a></p>
+      <p class="hero-phones">Teléfonos: <a href="tel:0982794792">098 279 4792</a> &nbsp;|&nbsp; <a href="tel:0994643660">099 464 3660</a></p>
       <a href="#consultas" class="btn-gold">Agendar Consulta</a>
     </div>
   </header>
@@ -38,9 +38,7 @@
   <section id="abogados" class="section bg-translucent">
     <h2>Nuestros Profesionales</h2>
     <p class="section-desc">Patrocinio y asesoría jurídica a nivel nacional.</p>
-    
     <div class="socios-container">
-      <!-- Extremo Izquierdo -->
       <div class="socio-card">
         <div class="marco-foto">
           <img src="foto-luis.jpg" alt="Abogado Luis Huilcapi" class="socio-foto">
@@ -51,15 +49,13 @@
           <div class="linea-dorada"></div>
         </div>
       </div>
-
-      <!-- Extremo Derecho -->
       <div class="socio-card">
         <div class="marco-foto">
-          <img src="Foto-dixi.jpg" alt="Abogada Dixi Aroca" class="socio-foto">
+          <img src="Foto-dixi.jpg" alt="Abogada Dixy Aroca" class="socio-foto">
         </div>
         <div class="socio-info">
           <span class="socio-titulo">Abogada</span>
-          <h3>Dixi Aroca</h3>
+          <h3>Dixy Aroca</h3>
           <div class="linea-dorada"></div>
         </div>
       </div>
@@ -91,25 +87,20 @@
   <section id="calculadoras" class="section bg-translucent">
     <h2>Herramientas de Cálculo Legal (Ecuador 2026)</h2>
     <p class="section-desc">Obtén una estimación referencial gratuita basada en la normativa vigente.</p>
-
     <div class="calculadoras-grid">
-      <!-- Calculadora 1: Liquidación Laboral -->
       <div class="calc-card">
         <div class="calc-header">
           <h3>1. Liquidación Laboral Real (SBU $482)</h3>
           <span class="badge-ley">Código del Trabajo</span>
         </div>
-
         <div class="form-group">
           <label for="sueldoLaboral">Último Sueldo Mensual ($):</label>
           <input type="number" id="sueldoLaboral" value="482" min="1">
         </div>
-
         <div class="form-group">
           <label for="aniosTrabajo">Años completos trabajados:</label>
           <input type="number" id="aniosTrabajo" value="1" min="0" max="40">
         </div>
-
         <div class="form-group">
           <label for="motivoSalida">Motivo de terminación:</label>
           <select id="motivoSalida">
@@ -117,27 +108,22 @@
             <option value="despido">Despido Intempestivo</option>
           </select>
         </div>
-
         <button class="btn-gold full-width" onclick="calcularLiquidacion()">Calcular Liquidación</button>
-
         <div id="resLiquidacion" class="resultado-box hidden">
           <p class="res-detalle" id="detalleLiquidacion"></p>
           <p class="res-total">Estimado: <strong id="totalLiquidacion">$0.00</strong></p>
         </div>
       </div>
 
-      <!-- Calculadora 2: Pensión Alimenticia SUPA -->
       <div class="calc-card">
         <div class="calc-header">
           <h3>2. Pensión Alimenticia SUPA 2026</h3>
           <span class="badge-ley">Tabla MIES / MDH</span>
         </div>
-
         <div class="form-group">
           <label for="ingresosSupa">Ingresos Netos del Alimentante ($):</label>
           <input type="number" id="ingresosSupa" value="482" min="482">
         </div>
-
         <div class="form-group">
           <label for="numHijos">Número de Hijos:</label>
           <select id="numHijos">
@@ -146,7 +132,6 @@
             <option value="3">3 o más Hijos/as</option>
           </select>
         </div>
-
         <div class="form-group">
           <label for="edadHijos">Edad del hijo/a mayor:</label>
           <select id="edadHijos">
@@ -154,9 +139,7 @@
             <option value="mayor">De 3 años en adelante</option>
           </select>
         </div>
-
         <button class="btn-gold full-width" onclick="calcularSupa()">Calcular Pensión</button>
-
         <div id="resSupa" class="resultado-box hidden">
           <p class="res-detalle" id="detalleSupa"></p>
           <p class="res-total">Pensión Mensual: <strong id="totalSupa">$0.00</strong></p>
@@ -168,13 +151,11 @@
   <section id="consultas" class="section">
     <h2>Agendar Asesoría Legal</h2>
     <p class="section-desc">Selecciona el área de tu caso y coordina una atención personalizada a nivel nacional.</p>
-
     <div class="consulta-box">
       <div class="form-group">
         <label for="nombreCliente">Tu Nombre Completo:</label>
         <input type="text" id="nombreCliente" placeholder="Ej. Juan Pérez">
       </div>
-
       <div class="form-group">
         <label for="tipoConsulta">Especialidad Requerida:</label>
         <select id="tipoConsulta">
@@ -185,7 +166,6 @@
           <option value="Otro trámite legal">Otro trámite legal</option>
         </select>
       </div>
-
       <div class="form-group">
         <label for="modalidad">Modalidad de Atención:</label>
         <select id="modalidad">
@@ -193,15 +173,13 @@
           <option value="Presencial">Presencial</option>
         </select>
       </div>
-
       <div class="form-group">
         <label for="lineaContacto">Línea de Atención Directa:</label>
         <select id="lineaContacto">
-          <option value="593994643660">Abg. Luis Huilcapi - 099 464 3660</option>
-          <option value="593982794792">Abg. Dixi Aroca - 098 279 4792</option>
+          <option value="593982794792">Abg. Luis Huilcapi - 098 279 4792</option>
+          <option value="593994643660">Abg. Dixy Aroca - 099 464 3660</option>
         </select>
       </div>
-
       <button class="btn-confirmar" onclick="confirmarCita()">Solicitar Cita por WhatsApp</button>
     </div>
   </section>
@@ -209,11 +187,10 @@
   <footer>
     <p class="footer-brand"><strong>ESTUDIO JURÍDICO HUILCAPI & AROCA</strong></p>
     <p>Atención Jurídica a Nivel Nacional | Modalidad Presencial y Virtual</p>
-    <p class="footer-phones">Teléfonos de Contacto: <strong>099 464 3660</strong> &nbsp;|&nbsp; <strong>098 279 4792</strong></p>
+    <p class="footer-phones">Teléfonos de Contacto: <strong>098 279 4792</strong> &nbsp;|&nbsp; <strong>099 464 3660</strong></p>
     <p class="copy">&copy; 2026 ESTUDIO JURÍDICO HUILCAPI & AROCA. Todos los derechos reservados.</p>
   </footer>
 
-  <!-- BOT DE RESPUESTAS RÁPIDAS (Izquierda) -->
   <div class="chatbot-container">
     <div id="chatWindow" class="chat-window hidden">
       <div class="chat-header">
@@ -221,7 +198,7 @@
         <button onclick="toggleChat()" class="close-chat">&times;</button>
       </div>
       <div id="chatMessages" class="chat-messages">
-        <div class="bot-msg">¡Hola! Bienvenido al <strong>Estudio Jurídico HUILCAPI & AROCA</strong>. Selecciona una consulta rápida o contáctanos al <strong>099 464 3660 / 098 279 4792</strong>:</div>
+        <div class="bot-msg">¡Hola! Bienvenido al <strong>Estudio Jurídico HUILCAPI & AROCA</strong>. Selecciona una consulta rápida o habla directo por WhatsApp:</div>
       </div>
       <div class="chat-options">
         <button onclick="responderBot('alimentos')">¿Cómo iniciar juicio de alimentos?</button>
@@ -233,11 +210,18 @@
     <button class="chatbot-btn" onclick="toggleChat()">Asistente Legal</button>
   </div>
 
-  <!-- BOTÓN FLOTANTE DE WHATSAPP (Derecha) -->
-  <a href="https://wa.me." class="whatsapp-float" target="_blank">
-    WhatsApp
-  </a>
-
-  <script src="script.js"></script>
-</body>
-</html>
+  <div class="whatsapp-container">
+    <div id="waMenu" class="wa-menu hidden">
+      <div class="wa-header">
+        <span>Contactar por WhatsApp</span>
+        <button onclick="toggleWa()" class="close-wa">&times;</button>
+      </div>
+      <button type="button" onclick="abrirWhatsApp('593982794792')" class="wa-item">
+        <strong>Abg. Luis Huilcapi</strong>
+        <span>098 279 4792</span>
+      </button>
+      <button type="button" onclick="abrirWhatsApp('593994643660')" class="wa-item">
+        <strong>Abg. Dixy Aroca</strong>
+        <span>099 464 3660</span>
+      </button>
+    </div>
